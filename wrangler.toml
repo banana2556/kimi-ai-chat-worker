@@ -1,0 +1,11 @@
+name = "kimi-ai-chat-2api"
+main = "src/index.ts"
+compatibility_date = "2026-07-17"
+
+[vars]
+UPSTREAM_CHAT_URL = "https://kimi-ai.chat/chat/"
+MODEL_NAME = "kimi-ai-chat"
+CONTEXT_MODE = "full"
+
+[observability]
+enabled = true
